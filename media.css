@@ -1,0 +1,199 @@
+/* ---------------- Responsive Design ---------------- */
+
+/* Medium screens (tablets & small laptops) */
+@media (max-width: 1024px) {
+  .searchbox {
+    max-width: 300px;
+  }
+
+  .orderbanner {
+    gap: 10px;
+  }
+
+  .orderbanner img {
+    width: 180px;
+  }
+
+  .categorySelection {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+
+  /* Login page */
+  .container {
+    max-width: 350px;
+    margin: 40px auto;
+    padding: 25px;
+  }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .searchbox {
+    margin: 10px 0;
+    width: 100%;
+  }
+
+  .headerbtn {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  .orderbanner {
+    flex-direction: column;
+    align-items: center;
+    margin: 15px;
+  }
+
+  .orderbanner img {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .categorySelection {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-col {
+    margin-bottom: 15px;
+  }
+
+  .bottom-nav {
+    display: flex;
+  }
+
+  /* Login page */
+  .container {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  form input[type="text"],
+  form input[type="password"],
+  form input[type="email"] {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  form input[type="submit"] {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}
+
+/* Extra small screens (≤480px) */
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .header .logo a {
+    font-size: 1.2rem;
+  }
+
+  .searchbox input {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+
+  .searchbox button {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+
+  .categorySelection {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+
+  /* Login page */
+  .container .header h1 {
+    font-size: 1.2rem;
+  }
+
+  form label {
+    font-size: 0.85rem;
+  }
+
+  form input[type="submit"] {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .footer h3 {
+    font-size: 0.9rem;
+  }
+}
+
+/* ---------------- Responsive for Signup, Cart & Profile ---------------- */
+@media (max-width: 768px) {
+  .cart-container,
+  .profile-card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .profile-img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-container,
+  .profile-card {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .profile-card h3 {
+    font-size: 1rem;
+  }
+
+  .profile-card p {
+    font-size: 0.85rem;
+  }
+
+  #signupForm input,
+  #signupForm input[type="submit"] {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+/* ---------------- Responsive for Categories Page ---------------- */
+@media (max-width: 768px) {
+  .categories-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-container {
+    grid-template-columns: 1fr;
+  }
+
+  .cat-card {
+    padding: 12px;
+  }
+
+  .cat-card h4 {
+    font-size: 0.9rem;
+  }
+}
+

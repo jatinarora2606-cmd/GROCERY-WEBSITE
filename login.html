@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Quick Mart</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <header class="header">
+      <div class="logo"><a href="home.html">QUICK MART</a></div>
+    </header>
+    <h1>Login to Your Account</h1>
+
+    <form id="loginForm">
+      <label for="username">Email or Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <a href="#" class="forgot-password">I forgot my password</a>
+      <input type="submit" value="Log In">
+    </form>
+
+    <div class="auth-footer">
+      <h3>Or login with another account</h3>
+      <div class="auth-social">
+        <a href="#" aria-label="Login with Google"><i class="fab fa-google"></i></a>
+        <a href="#" aria-label="Login with Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Login with Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Login with LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Login with GitHub"><i class="fab fa-github"></i></a>
+      </div>
+      <p>Not a member yet? <a href="signup.html"><strong>Sign up free</strong></a></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault(); 
+      // Basic client-side validation
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (username.length > 0 && password.length > 0) {
+        // Redirect to homepage after "successful" login
+        window.location.href = "home.html"; 
+      } else {
+        alert("Please fill in both fields.");
+      }
+    });
+  </script>
+</body>
+</html>

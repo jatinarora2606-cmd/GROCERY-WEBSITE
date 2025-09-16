@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Quick Mart</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo"><a href="home.html">QUICK MART</a></div>
+    <h2 style="color: var(--secondary);">Checkout</h2>
+  </header>
+
+  <main class="container">
+    <div class="checkout-container">
+      <div class="checkout-form-section">
+        <h2>Delivery & Payment</h2>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Delivery Address</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" required>
+          </div>
+
+          <div class="form-group">
+            <label for="payment">Payment Method</label>
+            <select id="payment" name="payment" required>
+              <option value="">Select a payment method</option>
+              <option value="card">Credit/Debit Card</option>
+              <option value="cod">Cash on Delivery</option>
+              <option value="upi">UPI</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary place-order-btn">Place Order</button>
+        </form>
+      </div>
+
+      <div class="order-summary-section">
+        <h3>Order Summary</h3>
+        <div class="order-summary-item"><span>Apples (1kg)</span><span>$4.75</span></div>
+        <div class="order-summary-item"><span>Milk (1L)</span><span>$1.50</span></div>
+        <div class="order-summary-item"><span>Delivery Fee</span><span>$2.50</span></div>
+        <div class="order-summary-total"><span>Total</span><span>$8.75</span></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("checkoutForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      // In a real website, this would process the payment.
+      // For this static project, we just redirect.
+      window.location.href = "order-confirmation.html";
+    });
+  </script>
+
+  <nav class="bottom-nav">
+    <a href="home.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="categories.html"><i class="fas fa-th-large"></i><span>Categories</span></a>
+    <a href="cart.html" class="active"><i class="fas fa-shopping-cart"></i><span>Cart</span></a>
+    <a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a>
+  </nav>
+
+</body>
+</html>
